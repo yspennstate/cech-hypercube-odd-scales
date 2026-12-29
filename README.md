@@ -8,7 +8,7 @@ Let N(Q_n, r) be the Čech complex of the hypercube graph Q_n at integer scale r
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24569831)): the paper.
 - `check_syndrome_fibres.py` checks the syndrome-fibre construction of Section 4 for m = 6, 7, 8, 9: the fibres are independent and dominating, the simple columns span, consecutive fibres induce perfect matchings, and the vertex maps of Lemma 4.5 behave as stated. Output: `fibres_output.txt`.
 - `betti_numbers.py` computes the reduced Betti numbers over F_p of N(Q_m, 2m-3) for m = 3, 4, 5 through Alexander duality with the independence complex of Q_m. Output: `betti_output.txt`.
 - `SHA256SUMS`: sha256 of each file above.
